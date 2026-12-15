@@ -8,7 +8,7 @@ publishdate: 2026-12-15
 
 Recently, I was curious as to how feasible it would be to make milk tea with boba at home. I like going out to get it, but it's very expensive, and I would also prefer to have it more on-demand. So I looked up the WikiHow article on it. I know some people don't like WikiHow, but I always found it charming, and pretty decent if you want a quick-and-dirty guide without having to consult the large amount of nerds on Reddit.
 
-[https://www.wikihow.com/Make-Tapioca-Pearls](This) was the recipe I consulted. All I needed for the pearls was tapioca flour, which was really surprising to me.
+[This](https://www.wikihow.com/Make-Tapioca-Pearls) was the recipe I consulted. All I needed for the pearls was tapioca flour, which was really surprising to me.
 
 Getting my hands on tapioca flour wasn't easy, though. The first place I saw that had it was a big grocery store near me, but when I visited, it was out of stock. Given the high popularity of bubble tea around where I live, I got the impression that I was far from the first to tap in to this method. My second visit a few days ago was more fortuitous by only a slim margin--for only $5, the second-last bag of tapioca flour on the shelf was mine. Clearly this stuff is a high-value commodity.
 
